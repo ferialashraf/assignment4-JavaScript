@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.parent {
+  background: linear-gradient(to right, #ff416c, #ff4b2b, #a044ff, #00c9ff);
+}
+.transparent-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+    animation: slideUp 1.2s ease-out;
+}
+
+.form-control::placeholder {
+  color: #eee;
+  opacity: 1;
+}
+
+.form-control:focus {
+  border-color: #ff007b;
+  box-shadow: 0 0 0 0.25rem rgba(255, 0, 123, 0.25);
+}
+
+/* Animation*/
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
